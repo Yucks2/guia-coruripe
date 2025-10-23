@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="utf-8">
+        <title>Guia de Coruripe</title>
+        <style>
+            body{
+                margin: 0;
+                padding: 0;
+            }
+            .container-principal {
+                display: flex;   
+                flex-wrap: wrap;
+                justify-content: center;
+                padding: 20px;
+                gap: 200px;
+            }
+            .introducao {
+                background-color: rgb(255, 255, 255);
+                border-radius: 8px;
+                font-family: Verdana, Geneva, Tahoma, sans-serif;
+                color: rgb(9, 5, 43);
+                padding: 20px;
+                text-align: justify;
+                border: 2px solid black;
+                flex-basis: 400px;
+                max-width: 500px;
+            }
+            .coluna-links {
+                display: flex;
+                flex-direction: column;
+                gap: 20px;
+                flex-basis: 400px;
+                flex-grow: 1;
+                max-width: 500px;
+            }
+            .bloco-link {
+                border-radius: 8px;
+                border: 2px solid black;
+                font-family: Verdana, Geneva, Tahoma, sans-serif;
+                color: white;
+                height: 120px;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                background-size: cover;
+                background-position: center;
+            }
+            .fundo_logo_coruripe {
+                background-color: white;
+                margin-top: 0%;
+            }
+            .logo_coruripe {
+                display: block;
+                margin-left: auto;
+                margin-right: auto;
+                width: 450px;
+                margin-bottom: 40px;
+                margin-top: 0px;
+            }
+            #bloco-pontos {
+                background-image: linear-gradient(rgba(48, 159, 178,0.65), rgba(48, 159, 178,0.65)), url('imagens/praia-pontal.jpg');
+            }
+
+            #bloco-cultura {
+                background-image: linear-gradient(rgba(241, 35, 120, 0.65), rgba(241, 35, 120, 0.65)), url('imagens/artesanato-coruripe.jpg');
+            }
+
+            #bloco-historia {
+                background-image: linear-gradient(rgba(244, 194, 25, 0.65), rgba(244, 194, 25, 0.65)), url('imagens/igreja-poxim.jpg');
+            }
+        </style>
+    </head>
+
+    <body style="background-image: linear-gradient(rgba(85, 119, 136, 0.80), rgba(85, 119, 136, 0.80)), url(imagens/farol-pontal.jpg);">
+        <div class="fundo_logo_coruripe">
+            <img class="logo_coruripe" src="imagens/logo-coruripe.png">
+        </div>
+
+        <main class="container-principal">
+            <div class="introducao">
+                <p style="font-size: x-large; text-align: justify;">Venha conhecer os principais pontos turísticos da cidade de Coruripe, município localizado em Alagoas. Nela você pode encontrar praias, artesanato, comidas e outros itens do seu interesse.</p>
+                <p style="font-size: x-large; text-align: justify;">Dados da cidade</p>
+                <ul>
+                    <li>População: 57.294 habitantes</li>
+                    <li>Extensão territorial: 898.626 km²</li>
+                    <li>Aniversário da cidade: 16 de maio</li>
+                </ul>
+            </div>
+
+            <div class="coluna-links">
+                <div class="bloco-link" id="bloco-pontos">
+                    <h2>Pontos Turísticos</h2>
+                </div>
+
+                <div class="bloco-link" id="bloco-cultura">
+                    <h2>Cultura</h2>
+                </div>
+                
+                <div class="bloco-link" id="bloco-historia">
+                    <h2>História</h2> </div>
+            </div>
+        </main>
+
+    </body>
